@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.mov
+seq_to_mov/bin/ffmpeg.exe
+seq_to_mov/bin/ffmpeg
+.DS_Store
+Thumbs.db
